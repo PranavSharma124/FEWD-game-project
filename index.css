@@ -1,0 +1,44 @@
+body{
+    background-color: aqua;
+}
+#title{
+    display: flex;
+    justify-content: center;
+}
+
+#Scoreboard{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+.mole{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+}
+
+section{
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#hole-1{
+    border-radius: 50%;
+
+}
+
+#hole-2{
+    border-radius: 50%;
+}
+
+#hole-3{
+    border-radius: 50%;
+}
+
+.active{
+background-color: green;
+}
